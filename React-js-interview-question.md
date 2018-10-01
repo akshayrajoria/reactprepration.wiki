@@ -21,4 +21,12 @@ ANS : Component lifecycle is an essential part of this platform. Basically, they
 ANS : 1. Initialization
       2. State/Property Updates
       3. Destruction
+5) When ReactJS released?
+ANS : March 2013
 
+6) What do you mean by Redux?
+ANS : Many times there is a need to handle the data of an app in a reliable manner. For such tasks, Redux is used. It accurately performs its task and always makes sure that the entire data has been controlled. It is also possible to apply filters in case only a specific part of data is required.
+
+7) What is current stable version of ReactJS?
+ANS : Version: 15.5 current version - 16.5.2
+      Release on: April 7, 2017
