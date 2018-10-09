@@ -30,3 +30,11 @@ ANS : Many times there is a need to handle the data of an app in a reliable mann
 7) What is current stable version of ReactJS?
 ANS : Version: 15.5 current version - 16.5.2
       Release on: April 7, 2017
+
+8) What do you understand from “In React, everything is a component.”
+ANS: Components are the building blocks of a React application’s UI. These components split up the entire UI into small independent and reusable pieces. Then it renders each of these components independent of each other without affecting the rest of the UI.
+
+9) Explain the purpose of render() in React.
+ANS: Each React component must have a render() mandatorily. It returns a single React element which is the representation of the native DOM component. If more than one HTML element needs to be rendered, then they must be grouped together inside one enclosing tag such as <form>, <group>,<div> etc. This function must be kept pure i.e., it must return the same result each time it is invoked.
+
+10) 
