@@ -37,4 +37,8 @@ ANS: Components are the building blocks of a React application’s UI. These com
 9) Explain the purpose of render() in React.
 ANS: Each React component must have a render() mandatorily. It returns a single React element which is the representation of the native DOM component. If more than one HTML element needs to be rendered, then they must be grouped together inside one enclosing tag such as <form>, <group>,<div> etc. This function must be kept pure i.e., it must return the same result each time it is invoked.
 
-10) 
+10) What are the features of React? 
+ANS: Major features of React are listed below:
+It uses the virtual DOM instead of the real DOM.
+It uses server-side rendering.
+It follows uni-directional data flow or data binding.
