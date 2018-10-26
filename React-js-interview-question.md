@@ -1,6 +1,6 @@
-1) Which Version right now you are using in react ?
+ 1) Which Version right now you are using in react ?
 
-Ans : "axios": "^0.17.1",
+  Ans : "axios": "^0.17.1",
     "dotenv": "^5.0.0",
     "react": "^16.2.0",
     "react-dom": "^16.2.0",
